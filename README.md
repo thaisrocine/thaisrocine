@@ -1,40 +1,25 @@
 
-# Hi, I'm Thaís! 👋
+<div align="center">
+  <img src="https://github.com/thaisrocine/imagens-prova/blob/main/Desenvolvedora%20Codando%20em%20Nove%20Momentos.gif?raw=true" width="360" />
+</div>
 
-**Software Engineer | Brazil 🇧🇷**
+<h1 align="center">Hi, I'm Thais! 👋</h1>
 
-I'm a Software Engineer passionate about building software products, solving complex problems, and exploring new technologies.
+<p align="center">
+  Software Engineer from Brazil 🇧🇷
+</p>
 
-My main experience is in frontend and full-stack development, working with modern JavaScript and TypeScript ecosystems.
+### About me
 
-### 💻 Technologies & Tools
+- 💻 Software Engineer passionate about building software.
+- ⚛️ Working with React, TypeScript and Node.js.
+- 🔬 Interested in Software Engineering and research.
+- 👩‍💻 Enthusiast of competitive programming and women in tech.
 
-- **Languages:** TypeScript, JavaScript, Java, Python
-- **Frontend:** React, Next.js
-- **Backend:** Node.js
-- **Testing:** Jest, Cypress
-- **Other:** Git, AWS, Docker
+### Tech Stack
 
-### 🔬 Areas of Interest
+`TypeScript` · `JavaScript` · `React` · `Next.js` · `Node.js` · `Java` · `Python`
 
-- Software Engineering
-- Software Testing and Test Automation
-- AI Agents for Software Engineering
-- Developer Experience
-- Programming Education
+### Connect with me
 
-### 👩‍💻 Beyond Software Engineering
-
-I'm also involved in initiatives that encourage women in technology and competitive programming.
-
-- **Maratona Feminina de Programação:** Leadership and organization of initiatives to increase women's participation in competitive programming.
-- **Win Competitive Coding:** Organizing programming training activities and competitions.
-
-### 📚 Academic Interests
-
-Interested in Software Engineering research, particularly autonomous agents, software refactoring, and programming education.
-
-### 📫 Let's Connect!
-
-- [LinkedIn](SEU_LINKEDIN)
-- [GitHub](https://github.com/thaisrocine)
+[LinkedIn](https://www.linkedin.com/in/thaissalmeidaa/) · [GitHub](https://github.com/thaisrocine)
