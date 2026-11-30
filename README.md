@@ -28,7 +28,7 @@ My main experience is in frontend and full-stack development, working with moder
 I'm also involved in initiatives that encourage women in technology and competitive programming.
 
 - **Maratona Feminina de Programação:** Leadership and organization of initiatives to increase women's participation in competitive programming.
-- **Women's Competitive Coding:** Organizing programming training activities and competitions.
+- **Win Competitive Coding:** Organizing programming training activities and competitions.
 
 ### 📚 Academic Interests
 
