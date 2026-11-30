@@ -15,7 +15,7 @@
 
 
 <div align="center">
-  <img src="https://github.com/thaisrocine/imagens-prova/blob/main/Desenvolvedora%20Codando%20em%20Nove%20Momentos.gif?raw=true" width="360" />
+  <img src="https://github.com/thaisrocine/imagens-prova/blob/main/Desenvolvedora%20Codando%20em%20Nove%20Momentos.gif?raw=true" width="600" />
 </div> 
 
 ### Tech Stack
