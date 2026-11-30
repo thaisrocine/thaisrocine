@@ -1,6 +1,6 @@
 
 
-<h1 align="center">Hi, I'm Thais! 👋</h1>
+<h1 align="center">Hi, I'm Thais Almeida! 👋</h1>
 
 <p align="center">
   Software Engineer from Brazil 🇧🇷
@@ -24,4 +24,6 @@
 
 ### Connect with me
 
-[LinkedIn](https://www.linkedin.com/in/thaissalmeidaa/) · [GitHub](https://github.com/thaisrocine)
+[LinkedIn](https://www.linkedin.com/in/thaissalmeidaa/) · [GitHub](https://github.com/thaisrocine) 
+
+E-mail: thais.almeidacc@gmail.com 
