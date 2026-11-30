@@ -1,7 +1,4 @@
 
-<div align="center">
-  <img src="https://github.com/thaisrocine/imagens-prova/blob/main/Desenvolvedora%20Codando%20em%20Nove%20Momentos.gif?raw=true" width="360" />
-</div>
 
 <h1 align="center">Hi, I'm Thais! 👋</h1>
 
@@ -15,6 +12,11 @@
 - ⚛️ Working with React, TypeScript and Node.js.
 - 🔬 Interested in Software Engineering and research.
 - 👩‍💻 Enthusiast of competitive programming and women in tech.
+
+
+<div align="center">
+  <img src="https://github.com/thaisrocine/imagens-prova/blob/main/Desenvolvedora%20Codando%20em%20Nove%20Momentos.gif?raw=true" width="360" />
+</div> 
 
 ### Tech Stack
 
